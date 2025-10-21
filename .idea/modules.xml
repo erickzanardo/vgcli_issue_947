@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+<module fileurl="file://$PROJECT_DIR$/apps/app_1/melos_app_1.iml" filepath="$PROJECT_DIR$/apps/app_1/melos_app_1.iml"/>
+<module fileurl="file://$PROJECT_DIR$/apps/app_10/melos_app_10.iml" filepath="$PROJECT_DIR$/apps/app_10/melos_app_10.iml"/>
+<module fileurl="file://$PROJECT_DIR$/apps/app_2/melos_app_2.iml" filepath="$PROJECT_DIR$/apps/app_2/melos_app_2.iml"/>
+<module fileurl="file://$PROJECT_DIR$/apps/app_3/melos_app_3.iml" filepath="$PROJECT_DIR$/apps/app_3/melos_app_3.iml"/>
+<module fileurl="file://$PROJECT_DIR$/apps/app_4/melos_app_4.iml" filepath="$PROJECT_DIR$/apps/app_4/melos_app_4.iml"/>
+<module fileurl="file://$PROJECT_DIR$/apps/app_5/melos_app_5.iml" filepath="$PROJECT_DIR$/apps/app_5/melos_app_5.iml"/>
+<module fileurl="file://$PROJECT_DIR$/apps/app_6/melos_app_6.iml" filepath="$PROJECT_DIR$/apps/app_6/melos_app_6.iml"/>
+<module fileurl="file://$PROJECT_DIR$/apps/app_7/melos_app_7.iml" filepath="$PROJECT_DIR$/apps/app_7/melos_app_7.iml"/>
+<module fileurl="file://$PROJECT_DIR$/apps/app_8/melos_app_8.iml" filepath="$PROJECT_DIR$/apps/app_8/melos_app_8.iml"/>
+<module fileurl="file://$PROJECT_DIR$/apps/app_9/melos_app_9.iml" filepath="$PROJECT_DIR$/apps/app_9/melos_app_9.iml"/>
+<module fileurl="file://$PROJECT_DIR$/melos_my_project.iml" filepath="$PROJECT_DIR$/melos_my_project.iml"/>
+    </modules>
+  </component>
+</project>

@@ -1,0 +1,22 @@
+name: my_project
+publish_to: none
+environment:
+  sdk: ^3.9.0
+workspace:
+  - apps/app_1
+  - apps/app_2
+  - apps/app_3
+  - apps/app_4
+  - apps/app_5
+  - apps/app_6
+  - apps/app_7
+  - apps/app_8
+  - apps/app_9
+  - apps/app_10
+dev_dependencies:
+  melos: ^7.2.0
+
+melos:
+  scripts:
+    test_all:
+      run: melos exec -c 10 -- very_good test -j 4
